@@ -188,11 +188,16 @@
             font-size: 0.85rem;
         }
 
-        /* --- Languages --- */
+        /* --- Languages & Additional Info --- */
+        .cv-bottom-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 36px;
+        }
+
         .cv-lang-item {
             display: flex;
             justify-content: space-between;
-            max-width: 350px;
             margin-bottom: 4px;
             font-size: 0.9rem;
         }
@@ -264,7 +269,7 @@
                 <div><a href="mailto:fferobrine@gmail.com">fferobrine@gmail.com</a></div>
                 <div><a href="https://fernandogracia.dev" target="_blank">fernandogracia.dev</a></div>
                 <div><a href="https://github.com/ferobrine" target="_blank">github.com/ferobrine</a></div>
-                <div>Granada, España · Permiso de conducir B</div>
+                <div>Granada, España</div>
             </div>
         </div>
 
@@ -337,16 +342,26 @@
             </div>
         </div>
 
-        <!-- Idiomas -->
-        <div class="cv-section">
-            <h2>Idiomas</h2>
-            <div class="cv-lang-item">
-                <span class="cv-lang-name">Español</span>
-                <span class="cv-lang-level">Nativo</span>
+        <!-- Idiomas y Otros Datos -->
+        <div class="cv-bottom-grid">
+            <div class="cv-section">
+                <h2>Idiomas</h2>
+                <div class="cv-lang-item">
+                    <span class="cv-lang-name">Español</span>
+                    <span class="cv-lang-level">Nativo</span>
+                </div>
+                <div class="cv-lang-item">
+                    <span class="cv-lang-name">Inglés</span>
+                    <span class="cv-lang-level">B2 — Cambridge FCE</span>
+                </div>
             </div>
-            <div class="cv-lang-item">
-                <span class="cv-lang-name">Inglés</span>
-                <span class="cv-lang-level">B2 — Cambridge FCE</span>
+
+            <div class="cv-section">
+                <h2>Otros Datos</h2>
+                <div class="cv-lang-item">
+                    <span class="cv-lang-name">Permiso de conducir</span>
+                    <span class="cv-lang-level">Tipo B</span>
+                </div>
             </div>
         </div>
     </div>
