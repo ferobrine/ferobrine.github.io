@@ -230,9 +230,12 @@
 
         /* --- Print styles --- */
         @media print {
-            html { font-size: 14px; }
+            html { font-size: 13.5px; }
             body { background: none; padding: 0; }
-            .page { box-shadow: none; padding: 30px 40px; width: 100%; min-height: auto; border-radius: 0; }
+            .page { box-shadow: none; padding: 20px 36px; width: 100%; min-height: auto; border-radius: 0; }
+            .cv-header { padding-bottom: 14px; margin-bottom: 16px; }
+            .cv-section { margin-bottom: 15px; }
+            .cv-item, .cv-project { margin-bottom: 10px; }
             .cv-actions { display: none !important; }
             @page { margin: 10mm; size: A4; }
         }
@@ -259,6 +262,7 @@
             </div>
             <div class="cv-contact">
                 <div><a href="mailto:fferobrine@gmail.com">fferobrine@gmail.com</a></div>
+                <div><a href="https://fernandogracia.dev" target="_blank">fernandogracia.dev</a></div>
                 <div><a href="https://github.com/ferobrine" target="_blank">github.com/ferobrine</a></div>
                 <div>Granada, España</div>
             </div>
@@ -280,6 +284,19 @@
                 </div>
                 <div class="cv-institution">Universidad de Granada (UGR)</div>
                 <p>5º curso. Formación integral en desarrollo de software, arquitectura de sistemas, bases de datos, gestión empresarial, finanzas y economía.</p>
+            </div>
+        </div>
+
+        <!-- Premios y Reconocimientos -->
+        <div class="cv-section">
+            <h2>Premios y Reconocimientos</h2>
+            <div class="cv-item">
+                <div class="cv-item-header">
+                    <h3>Primer Premio a la Solución Más Innovadora — IV Hackathon de Innovación</h3>
+                    <span class="cv-date">Noviembre 2026</span>
+                </div>
+                <div class="cv-institution">Cátedra de Intraemprendimiento e Innovación Lactalis Puleva – Universidad de Granada (Incubadora de Talento)</div>
+                <p>Galardonado por presentar una propuesta creativa y transformadora ante un reto empresarial real, aportando soluciones de organización y gestión desarrolladas en equipo.</p>
             </div>
         </div>
 
